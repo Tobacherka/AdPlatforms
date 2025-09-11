@@ -1,6 +1,4 @@
 ﻿namespace AdPlatforms.Models
 {
-    public class UploadResult
-    {
-    }
+    public record UploadResult(int TotalLines, int AdPlatformCount, List<ParseError> Errors);
 }

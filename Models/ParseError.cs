@@ -1,6 +1,4 @@
 ﻿namespace AdPlatforms.Models
 {
-    public class ParseError
-    {
-    }
+    public record ParseError(int Line, string Message);
 }
